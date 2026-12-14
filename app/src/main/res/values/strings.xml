@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">SplitTone</string>
+    <string name="playback_channel_name">SplitTone Playback</string>
+    <string name="playback_channel_desc">Controls for active music playback</string>
+</resources>

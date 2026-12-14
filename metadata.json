@@ -1,0 +1,6 @@
+{
+  "name": "SplitTone",
+  "description": "On-device music player, AI stem separation studio, and multi-track stem mixer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
